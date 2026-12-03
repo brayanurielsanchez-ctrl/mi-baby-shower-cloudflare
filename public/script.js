@@ -183,13 +183,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
     /*
        Fecha del evento:
-       Domingo 6 de diciembre de 2026
+       Domingo 27 de diciembre de 2026
        Hora: 5:00 p. m.
        Zona horaria: México (UTC-6)
     */
 
     const fechaBabyShower = new Date(
-        "2026-12-06T17:00:00-06:00"
+        "2026-12-27T17:00:00-06:00"
     ).getTime();
 
     function actualizarCuentaRegresiva() {
