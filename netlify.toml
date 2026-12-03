@@ -1,0 +1,6 @@
+[build]
+  publish = "public"
+
+[build.environment]
+  # This is a static site (no Next.js); skip the Next.js runtime plugin enabled in the UI
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
